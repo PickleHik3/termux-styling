@@ -1,9 +1,10 @@
 # Termux:Styling
 
 > **Fork notice — [Termux Launcher](https://github.com/PickleHik3/termux-launcher) companion builds.**
-> This fork publishes Termux:Styling releases in two editions matching the launcher's editions:
+> This fork publishes Termux:Styling releases in three editions matching the launcher's editions:
 >
 > - **Termux edition** (`com.termux.styling`, plain release tags, e.g. `v0.32.1`) — pairs with the `com.termux` launcher edition.
+> - **Trmx edition** (`io.trmx.tl.styling`, `trmx-` release tags, e.g. `trmx-v0.32.3`) — pairs with the `io.trmx.tl` launcher edition and installs alongside official Termux and official Termux:Styling.
 > - **VAJ edition** (`io.vaj.tl.styling`, `-vaj` release tags, e.g. `v0.32.1-vaj`) — pairs with the `io.vaj.tl` launcher edition and installs alongside official Termux and official Termux:Styling.
 >
 > Install the release whose tag matches your launcher edition. Add-ons must share the launcher's signing key and package family, so official F-Droid builds will not pair with the launcher.
