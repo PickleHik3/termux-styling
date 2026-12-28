@@ -35,7 +35,7 @@
             android:strokeLineCap="round"
             android:strokeLineJoin="round" />
 
-        <!-- the Trmx edition's x, as on its launcher's icon -->
+        <!-- the x, as on the launcher's icon -->
         <path
             android:pathData="M75.5,16.5 L92.5,33.5 M92.5,16.5 L75.5,33.5"
             android:strokeColor="#0CD5B9"
