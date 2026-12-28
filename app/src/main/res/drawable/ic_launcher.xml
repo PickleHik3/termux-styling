@@ -21,7 +21,7 @@
 
         <!-- droplet outline -->
         <path
-            android:pathData="M54,17 C54,17 30,47 30,62.5 A24,24 0 0 0 78,62.5 C78,47 54,17 54,17 Z"
+            android:pathData="M48,20 C48,20 24,50 24,65.5 A24,24 0 0 0 72,65.5 C72,50 48,20 48,20 Z"
             android:strokeColor="#0CD5B9"
             android:strokeWidth="7.5"
             android:strokeLineCap="round"
@@ -29,7 +29,15 @@
 
         <!-- inner highlight arc -->
         <path
-            android:pathData="M41.5,62 A13.5,13.5 0 0 0 52.5,75"
+            android:pathData="M35.5,65 A13.5,13.5 0 0 0 46.5,78"
+            android:strokeColor="#0CD5B9"
+            android:strokeWidth="7.5"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+
+        <!-- the x, as on the launcher's icon -->
+        <path
+            android:pathData="M75.5,16.5 L92.5,33.5 M92.5,16.5 L75.5,33.5"
             android:strokeColor="#0CD5B9"
             android:strokeWidth="7.5"
             android:strokeLineCap="round"
